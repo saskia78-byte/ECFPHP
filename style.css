@@ -1,0 +1,14 @@
+header {
+    background-color: #2d5f3f;
+    color: white;
+    height: 100px;
+    width: auto;
+    text-align: right;
+    line-height: 2;
+    font-size: large;
+}
+
+header a {
+    text-decoration: none;
+    color: white;
+}
